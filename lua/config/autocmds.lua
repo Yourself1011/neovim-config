@@ -12,6 +12,12 @@ vim.api.nvim_create_autocmd({ "BufLeave", "FocusLost" }, {
     nested = true,
 })
 
+vim.api.nvim_create_autocmd({ "FocusGained", "WinEnter" }, {
+    pattern = { "*" },
+    command = "checktime",
+    nested = true,
+})
+
 -- vim.api.nvim_create_autocmd("FileType", {
 --     pattern = "arduino",
 --     callback = function()
